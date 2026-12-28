@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "source": "GymApp repository data",
-  "sourceExportedAt": "2026-11-23T08:28:31.168Z",
-  "sourceUpdatedAt": "2026-11-23T08:28:31.167Z",
+  "sourceExportedAt": "2026-12-28T04:33:25.824Z",
+  "sourceUpdatedAt": "2026-12-28T04:32:49.000Z",
   "timezone": "Australia/Brisbane",
   "window": {
     "days": 31,
-    "startDate": "2026-10-25",
-    "endDate": "2026-11-24"
+    "startDate": "2026-11-28",
+    "endDate": "2026-12-28"
   },
   "totals": {
     "programs": 3,
     "exercises": 40,
-    "totalEntries": 256,
-    "entriesInWindow": 12,
+    "totalEntries": 261,
+    "entriesInWindow": 5,
     "sessionsInWindow": 1,
     "trainingDaysInWindow": 1,
-    "notesInWindow": 0
+    "notesInWindow": 5
   },
   "programTotals": [
     {
@@ -25,6 +25,13 @@
       "sessions": 5,
       "trainingDays": 5,
       "latestCompletedAt": "2026-10-16T23:07:51.234Z"
+    },
+    {
+      "programName": "Gym session",
+      "entries": 5,
+      "sessions": 1,
+      "trainingDays": 1,
+      "latestCompletedAt": "2026-12-28T04:32:49.000Z"
     },
     {
       "programName": "Program A",
@@ -43,118 +50,62 @@
   ],
   "windowProgramTotals": [
     {
-      "programName": "Program A",
-      "entries": 12,
+      "programName": "Gym session",
+      "entries": 5,
       "sessions": 1,
       "trainingDays": 1,
-      "latestCompletedAt": "2026-11-23T08:28:31.167Z"
+      "latestCompletedAt": "2026-12-28T04:32:49.000Z"
     }
   ],
   "recentSessions": [
     {
-      "date": "2026-11-23",
-      "programId": "program-a",
-      "programName": "Program A",
-      "startedAt": "2026-11-23T08:10:44.683Z",
-      "completedAt": "2026-11-23T08:28:31.167Z",
-      "entryCount": 12,
-      "notesCount": 0,
+      "date": "2026-12-28",
+      "programId": "gym-session",
+      "programName": "Gym session",
+      "startedAt": "2026-12-28T04:15:01.000Z",
+      "completedAt": "2026-12-28T04:32:49.000Z",
+      "entryCount": 5,
+      "notesCount": 5,
       "exercises": [
         {
-          "exerciseId": "assisted-chin-up",
-          "exerciseName": "Assisted chin-up",
-          "value": "12",
-          "numericValue": 12,
-          "unit": "kg",
-          "hasNotes": false
-        },
-        {
-          "exerciseId": "chest-supported-row",
-          "exerciseName": "Chest-supported row",
-          "value": "35",
-          "numericValue": 35,
-          "unit": "kg",
-          "hasNotes": false
-        },
-        {
-          "exerciseId": "straight-arm-pulldown",
-          "exerciseName": "Straight-arm pulldown",
-          "value": "19",
-          "numericValue": 19,
-          "unit": "kg",
-          "hasNotes": false
-        },
-        {
-          "exerciseId": "rear-delt-fly",
-          "exerciseName": "Rear delt fly",
-          "value": "",
-          "numericValue": null,
-          "unit": "kg",
-          "hasNotes": false
-        },
-        {
-          "exerciseId": "leg-press",
-          "exerciseName": "Leg press",
+          "exerciseId": "lat-pulldown",
+          "exerciseName": "Lat pulldown",
           "value": "45",
           "numericValue": 45,
           "unit": "kg",
-          "hasNotes": false
+          "hasNotes": true
         },
         {
-          "exerciseId": "dumbbell-romanian-deadlift",
-          "exerciseName": "Dumbbell Romanian deadlift",
-          "value": "15",
-          "numericValue": 15,
+          "exerciseId": "chest-press-machine",
+          "exerciseName": "Chest press",
+          "value": "45",
+          "numericValue": 45,
           "unit": "kg",
-          "hasNotes": false
-        },
-        {
-          "exerciseId": "dumbbell-external-rotation",
-          "exerciseName": "Dumbbell external rotation",
-          "value": "7",
-          "numericValue": 7,
-          "unit": "kg",
-          "hasNotes": false
-        },
-        {
-          "exerciseId": "weighted-dead-bug-hollow-hold",
-          "exerciseName": "Weighted dead bug / hollow hold",
-          "value": "10",
-          "numericValue": 10,
-          "unit": "seconds",
-          "hasNotes": false
-        },
-        {
-          "exerciseId": "farmers-carry",
-          "exerciseName": "Farmer's carry",
-          "value": "20",
-          "numericValue": 20,
-          "unit": "seconds",
-          "hasNotes": false
-        },
-        {
-          "exerciseId": "single-leg-leg-press",
-          "exerciseName": "Single-leg leg press",
-          "value": "",
-          "numericValue": null,
-          "unit": "kg",
-          "hasNotes": false
+          "hasNotes": true
         },
         {
           "exerciseId": "shoulder-press-machine",
           "exerciseName": "Shoulder press machine",
-          "value": "25",
-          "numericValue": 25,
+          "value": "15",
+          "numericValue": 15,
           "unit": "kg",
-          "hasNotes": false
+          "hasNotes": true
         },
         {
-          "exerciseId": "rotary-torso-machine",
-          "exerciseName": "Rotary torso machine",
-          "value": "",
-          "numericValue": null,
+          "exerciseId": "leg-extension",
+          "exerciseName": "Leg extension",
+          "value": "80",
+          "numericValue": 80,
           "unit": "kg",
-          "hasNotes": false
+          "hasNotes": true
+        },
+        {
+          "exerciseId": "pec-deck",
+          "exerciseName": "Pec deck",
+          "value": "45",
+          "numericValue": 45,
+          "unit": "kg",
+          "hasNotes": true
         }
       ]
     }
@@ -214,6 +165,17 @@
       "numericValue": 20,
       "unit": "reps",
       "hasNotes": false
+    },
+    {
+      "exerciseId": "chest-press-machine",
+      "exerciseName": "Chest press",
+      "programName": "Gym session",
+      "category": "",
+      "completedAt": "2026-12-28T04:19:57.000Z",
+      "value": "45",
+      "numericValue": 45,
+      "unit": "kg",
+      "hasNotes": true
     },
     {
       "exerciseId": "chest-supported-row",
@@ -438,24 +400,24 @@
     {
       "exerciseId": "lat-pulldown",
       "exerciseName": "Lat pulldown",
-      "programName": "Program B",
+      "programName": "Gym session",
       "category": "pull",
-      "completedAt": "2026-08-24T07:47:07.196Z",
-      "value": "50",
-      "numericValue": 50,
+      "completedAt": "2026-12-28T04:15:01.000Z",
+      "value": "45",
+      "numericValue": 45,
       "unit": "kg",
-      "hasNotes": false
+      "hasNotes": true
     },
     {
       "exerciseId": "leg-extension",
       "exerciseName": "Leg extension",
-      "programName": "Program B",
+      "programName": "Gym session",
       "category": "legs",
-      "completedAt": "2026-08-14T07:55:51.443Z",
-      "value": "50",
-      "numericValue": 50,
+      "completedAt": "2026-12-28T04:28:22.000Z",
+      "value": "80",
+      "numericValue": 80,
       "unit": "kg",
-      "hasNotes": false
+      "hasNotes": true
     },
     {
       "exerciseId": "leg-press",
@@ -513,6 +475,17 @@
       "hasNotes": false
     },
     {
+      "exerciseId": "pec-deck",
+      "exerciseName": "Pec deck",
+      "programName": "Gym session",
+      "category": "",
+      "completedAt": "2026-12-28T04:32:49.000Z",
+      "value": "45",
+      "numericValue": 45,
+      "unit": "kg",
+      "hasNotes": true
+    },
+    {
       "exerciseId": "rear-delt-fly",
       "exerciseName": "Rear delt fly",
       "programName": "Program A",
@@ -559,13 +532,13 @@
     {
       "exerciseId": "shoulder-press-machine",
       "exerciseName": "Shoulder press machine",
-      "programName": "Program A",
+      "programName": "Gym session",
       "category": "shoulders",
-      "completedAt": "2026-11-23T08:25:24.273Z",
-      "value": "25",
-      "numericValue": 25,
+      "completedAt": "2026-12-28T04:23:57.000Z",
+      "value": "15",
+      "numericValue": 15,
       "unit": "kg",
-      "hasNotes": false
+      "hasNotes": true
     },
     {
       "exerciseId": "single-arm-dumbbell-row",
