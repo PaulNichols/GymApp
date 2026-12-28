@@ -1,6 +1,6 @@
 {
   "appVersion": "0.1.0",
-  "exportedAt": "2026-11-23T08:28:31.168Z",
+  "exportedAt": "2026-12-28T04:33:25.824Z",
   "programs": [
     {
       "id": "program-a",
@@ -3410,6 +3410,66 @@
       "completedAt": "2026-11-23T08:28:31.167Z",
       "value": "",
       "unit": "kg"
+    },
+    {
+      "id": "entry-2026-12-28-lat-pulldown-paul-gym",
+      "exerciseId": "lat-pulldown",
+      "exerciseName": "Lat pulldown",
+      "programId": "gym-session",
+      "programName": "Gym session",
+      "equipment": "lat pulldown machine",
+      "completedAt": "2026-12-28T04:15:01.000Z",
+      "value": "45",
+      "unit": "kg",
+      "notes": "3 sets of 12 reps"
+    },
+    {
+      "id": "entry-2026-12-28-chest-press-machine-paul-gym",
+      "exerciseId": "chest-press-machine",
+      "exerciseName": "Chest press",
+      "programId": "gym-session",
+      "programName": "Gym session",
+      "equipment": "chest press machine",
+      "completedAt": "2026-12-28T04:19:57.000Z",
+      "value": "45",
+      "unit": "kg",
+      "notes": "3 sets of 12 reps"
+    },
+    {
+      "id": "entry-2026-12-28-shoulder-press-machine-paul-gym",
+      "exerciseId": "shoulder-press-machine",
+      "exerciseName": "Shoulder press machine",
+      "programId": "gym-session",
+      "programName": "Gym session",
+      "equipment": "shoulder press machine",
+      "completedAt": "2026-12-28T04:23:57.000Z",
+      "value": "15",
+      "unit": "kg",
+      "notes": "3 sets of 12 reps"
+    },
+    {
+      "id": "entry-2026-12-28-leg-extension-paul-gym",
+      "exerciseId": "leg-extension",
+      "exerciseName": "Leg extension",
+      "programId": "gym-session",
+      "programName": "Gym session",
+      "equipment": "leg extension machine",
+      "completedAt": "2026-12-28T04:28:22.000Z",
+      "value": "80",
+      "unit": "kg",
+      "notes": "3 sets of 12 reps"
+    },
+    {
+      "id": "entry-2026-12-28-pec-deck-paul-gym",
+      "exerciseId": "pec-deck",
+      "exerciseName": "Pec deck",
+      "programId": "gym-session",
+      "programName": "Gym session",
+      "equipment": "pec deck machine",
+      "completedAt": "2026-12-28T04:32:49.000Z",
+      "value": "45",
+      "unit": "kg",
+      "notes": "3 sets of 12 reps"
     }
   ]
 }
