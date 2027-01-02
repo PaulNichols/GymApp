@@ -1,6 +1,6 @@
 {
   "appVersion": "0.1.0",
-  "exportedAt": "2027-01-02T04:36:56.408Z",
+  "exportedAt": "2027-01-02T04:45:53.366Z",
   "programs": [
     {
       "id": "program-a",
@@ -3494,6 +3494,17 @@
       "value": "12",
       "unit": "kg",
       "notes": "12 kg of assistance"
+    },
+    {
+      "id": "entry-2027-01-02-chest-supported-row-paul-gym",
+      "exerciseId": "chest-supported-row",
+      "exerciseName": "Chest-supported row",
+      "programId": "program-a",
+      "programName": "Program A",
+      "equipment": "seated row machine",
+      "completedAt": "2027-01-02T04:45:53.366Z",
+      "value": "45",
+      "unit": "kg"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "GymApp repository data",
-  "sourceExportedAt": "2027-01-02T04:36:56.408Z",
-  "sourceUpdatedAt": "2027-01-02T04:36:56.408Z",
+  "sourceExportedAt": "2027-01-02T04:45:53.366Z",
+  "sourceUpdatedAt": "2027-01-02T04:45:53.366Z",
   "timezone": "Australia/Brisbane",
   "window": {
     "days": 31,
@@ -12,8 +12,8 @@
   "totals": {
     "programs": 3,
     "exercises": 40,
-    "totalEntries": 263,
-    "entriesInWindow": 7,
+    "totalEntries": 264,
+    "entriesInWindow": 8,
     "sessionsInWindow": 2,
     "trainingDaysInWindow": 2,
     "notesInWindow": 7
@@ -35,10 +35,10 @@
     },
     {
       "programName": "Program A",
-      "entries": 107,
+      "entries": 108,
       "sessions": 11,
       "trainingDays": 11,
-      "latestCompletedAt": "2027-01-02T04:36:56.408Z"
+      "latestCompletedAt": "2027-01-02T04:45:53.366Z"
     },
     {
       "programName": "Program B",
@@ -58,10 +58,10 @@
     },
     {
       "programName": "Program A",
-      "entries": 2,
+      "entries": 3,
       "sessions": 1,
       "trainingDays": 1,
-      "latestCompletedAt": "2027-01-02T04:36:56.408Z"
+      "latestCompletedAt": "2027-01-02T04:45:53.366Z"
     }
   ],
   "recentSessions": [
@@ -70,8 +70,8 @@
       "programId": "program-a",
       "programName": "Program A",
       "startedAt": "2027-01-02T04:32:33.483Z",
-      "completedAt": "2027-01-02T04:36:56.408Z",
-      "entryCount": 2,
+      "completedAt": "2027-01-02T04:45:53.366Z",
+      "entryCount": 3,
       "notesCount": 2,
       "exercises": [
         {
@@ -89,6 +89,14 @@
           "numericValue": 12,
           "unit": "kg",
           "hasNotes": true
+        },
+        {
+          "exerciseId": "chest-supported-row",
+          "exerciseName": "Chest-supported row",
+          "value": "45",
+          "numericValue": 45,
+          "unit": "kg",
+          "hasNotes": false
         }
       ]
     },
@@ -227,9 +235,9 @@
       "exerciseName": "Chest-supported row",
       "programName": "Program A",
       "category": "row",
-      "completedAt": "2026-11-23T08:10:45.199Z",
-      "value": "35",
-      "numericValue": 35,
+      "completedAt": "2027-01-02T04:45:53.366Z",
+      "value": "45",
+      "numericValue": 45,
       "unit": "kg",
       "hasNotes": false
     },
