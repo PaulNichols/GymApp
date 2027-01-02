@@ -1,6 +1,6 @@
 {
   "appVersion": "0.1.0",
-  "exportedAt": "2027-01-02T05:11:31.698Z",
+  "exportedAt": "2027-01-02T05:16:42.006Z",
   "programs": [
     {
       "id": "program-a",
@@ -3578,6 +3578,18 @@
       "value": "6",
       "unit": "kg",
       "notes": "6 kg per hand"
+    },
+    {
+      "id": "entry-2027-01-02-farmers-carry-paul-gym",
+      "exerciseId": "farmers-carry",
+      "exerciseName": "Farmer's carry",
+      "programId": "program-a",
+      "programName": "Program A",
+      "equipment": "dumbbells or kettlebells",
+      "completedAt": "2027-01-02T05:16:42.006Z",
+      "value": "30",
+      "unit": "seconds",
+      "notes": "3 × 30 seconds at 20 kg"
     }
   ]
 }

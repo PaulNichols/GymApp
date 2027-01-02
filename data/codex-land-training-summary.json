@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "GymApp repository data",
-  "sourceExportedAt": "2027-01-02T05:11:31.698Z",
-  "sourceUpdatedAt": "2027-01-02T05:11:31.698Z",
+  "sourceExportedAt": "2027-01-02T05:16:42.006Z",
+  "sourceUpdatedAt": "2027-01-02T05:16:42.006Z",
   "timezone": "Australia/Brisbane",
   "window": {
     "days": 31,
@@ -12,11 +12,11 @@
   "totals": {
     "programs": 3,
     "exercises": 41,
-    "totalEntries": 269,
-    "entriesInWindow": 13,
+    "totalEntries": 270,
+    "entriesInWindow": 14,
     "sessionsInWindow": 2,
     "trainingDaysInWindow": 2,
-    "notesInWindow": 11
+    "notesInWindow": 12
   },
   "programTotals": [
     {
@@ -35,10 +35,10 @@
     },
     {
       "programName": "Program A",
-      "entries": 113,
+      "entries": 114,
       "sessions": 11,
       "trainingDays": 11,
-      "latestCompletedAt": "2027-01-02T05:11:31.698Z"
+      "latestCompletedAt": "2027-01-02T05:16:42.006Z"
     },
     {
       "programName": "Program B",
@@ -58,10 +58,10 @@
     },
     {
       "programName": "Program A",
-      "entries": 8,
+      "entries": 9,
       "sessions": 1,
       "trainingDays": 1,
-      "latestCompletedAt": "2027-01-02T05:11:31.698Z"
+      "latestCompletedAt": "2027-01-02T05:16:42.006Z"
     }
   ],
   "recentSessions": [
@@ -70,9 +70,9 @@
       "programId": "program-a",
       "programName": "Program A",
       "startedAt": "2027-01-02T04:32:33.483Z",
-      "completedAt": "2027-01-02T05:11:31.698Z",
-      "entryCount": 8,
-      "notesCount": 6,
+      "completedAt": "2027-01-02T05:16:42.006Z",
+      "entryCount": 9,
+      "notesCount": 7,
       "exercises": [
         {
           "exerciseId": "abdominal-crunch-machine",
@@ -136,6 +136,14 @@
           "value": "6",
           "numericValue": 6,
           "unit": "kg",
+          "hasNotes": true
+        },
+        {
+          "exerciseId": "farmers-carry",
+          "exerciseName": "Farmer's carry",
+          "value": "30",
+          "numericValue": 30,
+          "unit": "seconds",
           "hasNotes": true
         }
       ]
@@ -374,11 +382,11 @@
       "exerciseName": "Farmer's carry",
       "programName": "Program A",
       "category": "power",
-      "completedAt": "2026-11-23T08:14:58.050Z",
-      "value": "20",
-      "numericValue": 20,
+      "completedAt": "2027-01-02T05:16:42.006Z",
+      "value": "30",
+      "numericValue": 30,
       "unit": "seconds",
-      "hasNotes": false
+      "hasNotes": true
     },
     {
       "exerciseId": "figure-four-stretch",
