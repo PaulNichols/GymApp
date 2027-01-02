@@ -1,6 +1,6 @@
 {
   "appVersion": "0.1.0",
-  "exportedAt": "2027-01-02T04:57:54.000Z",
+  "exportedAt": "2027-01-02T05:04:05.847Z",
   "programs": [
     {
       "id": "program-a",
@@ -3529,6 +3529,17 @@
       "value": "70",
       "unit": "Lbs",
       "notes": "Same as previous recorded weight: 70 lb (31.75 kg)."
+    },
+    {
+      "id": "entry-2027-01-02-leg-press-paul-gym",
+      "exerciseId": "leg-press",
+      "exerciseName": "Leg press",
+      "programId": "program-a",
+      "programName": "Program A",
+      "equipment": "leg press machine",
+      "completedAt": "2027-01-02T05:04:05.847Z",
+      "value": "45",
+      "unit": "kg"
     }
   ]
 }

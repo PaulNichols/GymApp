@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "GymApp repository data",
-  "sourceExportedAt": "2027-01-02T04:57:54.000Z",
-  "sourceUpdatedAt": "2027-01-02T04:57:54.000Z",
+  "sourceExportedAt": "2027-01-02T05:04:05.847Z",
+  "sourceUpdatedAt": "2027-01-02T05:04:05.847Z",
   "timezone": "Australia/Brisbane",
   "window": {
     "days": 31,
@@ -12,8 +12,8 @@
   "totals": {
     "programs": 3,
     "exercises": 40,
-    "totalEntries": 266,
-    "entriesInWindow": 10,
+    "totalEntries": 267,
+    "entriesInWindow": 11,
     "sessionsInWindow": 2,
     "trainingDaysInWindow": 2,
     "notesInWindow": 9
@@ -35,10 +35,10 @@
     },
     {
       "programName": "Program A",
-      "entries": 110,
+      "entries": 111,
       "sessions": 11,
       "trainingDays": 11,
-      "latestCompletedAt": "2027-01-02T04:57:54.000Z"
+      "latestCompletedAt": "2027-01-02T05:04:05.847Z"
     },
     {
       "programName": "Program B",
@@ -58,10 +58,10 @@
     },
     {
       "programName": "Program A",
-      "entries": 5,
+      "entries": 6,
       "sessions": 1,
       "trainingDays": 1,
-      "latestCompletedAt": "2027-01-02T04:57:54.000Z"
+      "latestCompletedAt": "2027-01-02T05:04:05.847Z"
     }
   ],
   "recentSessions": [
@@ -70,8 +70,8 @@
       "programId": "program-a",
       "programName": "Program A",
       "startedAt": "2027-01-02T04:32:33.483Z",
-      "completedAt": "2027-01-02T04:57:54.000Z",
-      "entryCount": 5,
+      "completedAt": "2027-01-02T05:04:05.847Z",
+      "entryCount": 6,
       "notesCount": 4,
       "exercises": [
         {
@@ -113,6 +113,14 @@
           "numericValue": 70,
           "unit": "Lbs",
           "hasNotes": true
+        },
+        {
+          "exerciseId": "leg-press",
+          "exerciseName": "Leg press",
+          "value": "45",
+          "numericValue": 45,
+          "unit": "kg",
+          "hasNotes": false
         }
       ]
     },
@@ -493,7 +501,7 @@
       "exerciseName": "Leg press",
       "programName": "Program A",
       "category": "legs",
-      "completedAt": "2026-11-23T08:10:49.838Z",
+      "completedAt": "2027-01-02T05:04:05.847Z",
       "value": "45",
       "numericValue": 45,
       "unit": "kg",
