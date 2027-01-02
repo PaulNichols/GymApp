@@ -1,6 +1,6 @@
 {
   "appVersion": "0.1.0",
-  "exportedAt": "2026-12-28T04:33:25.824Z",
+  "exportedAt": "2027-01-02T04:32:33.483Z",
   "programs": [
     {
       "id": "program-a",
@@ -3467,6 +3467,18 @@
       "programName": "Gym session",
       "equipment": "pec deck machine",
       "completedAt": "2026-12-28T04:32:49.000Z",
+      "value": "45",
+      "unit": "kg",
+      "notes": "3 sets of 12 reps"
+    },
+    {
+      "id": "entry-2027-01-02-abdominal-crunch-machine-paul-gym",
+      "exerciseId": "abdominal-crunch-machine",
+      "exerciseName": "Abdominal crunch machine",
+      "programId": "program-a",
+      "programName": "Program A",
+      "equipment": "abdominal crunch machine",
+      "completedAt": "2027-01-02T04:32:33.483Z",
       "value": "45",
       "unit": "kg",
       "notes": "3 sets of 12 reps"

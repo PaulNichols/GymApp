@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "source": "GymApp repository data",
-  "sourceExportedAt": "2026-12-28T04:33:25.824Z",
-  "sourceUpdatedAt": "2026-12-28T04:32:49.000Z",
+  "sourceExportedAt": "2027-01-02T04:32:33.483Z",
+  "sourceUpdatedAt": "2027-01-02T04:32:33.483Z",
   "timezone": "Australia/Brisbane",
   "window": {
     "days": 31,
-    "startDate": "2026-11-28",
-    "endDate": "2026-12-28"
+    "startDate": "2026-12-03",
+    "endDate": "2027-01-02"
   },
   "totals": {
     "programs": 3,
     "exercises": 40,
-    "totalEntries": 261,
-    "entriesInWindow": 5,
-    "sessionsInWindow": 1,
-    "trainingDaysInWindow": 1,
-    "notesInWindow": 5
+    "totalEntries": 262,
+    "entriesInWindow": 6,
+    "sessionsInWindow": 2,
+    "trainingDaysInWindow": 2,
+    "notesInWindow": 6
   },
   "programTotals": [
     {
@@ -35,10 +35,10 @@
     },
     {
       "programName": "Program A",
-      "entries": 105,
-      "sessions": 10,
-      "trainingDays": 10,
-      "latestCompletedAt": "2026-11-23T08:28:31.167Z"
+      "entries": 106,
+      "sessions": 11,
+      "trainingDays": 11,
+      "latestCompletedAt": "2027-01-02T04:32:33.483Z"
     },
     {
       "programName": "Program B",
@@ -55,9 +55,35 @@
       "sessions": 1,
       "trainingDays": 1,
       "latestCompletedAt": "2026-12-28T04:32:49.000Z"
+    },
+    {
+      "programName": "Program A",
+      "entries": 1,
+      "sessions": 1,
+      "trainingDays": 1,
+      "latestCompletedAt": "2027-01-02T04:32:33.483Z"
     }
   ],
   "recentSessions": [
+    {
+      "date": "2027-01-02",
+      "programId": "program-a",
+      "programName": "Program A",
+      "startedAt": "2027-01-02T04:32:33.483Z",
+      "completedAt": "2027-01-02T04:32:33.483Z",
+      "entryCount": 1,
+      "notesCount": 1,
+      "exercises": [
+        {
+          "exerciseId": "abdominal-crunch-machine",
+          "exerciseName": "Abdominal crunch machine",
+          "value": "45",
+          "numericValue": 45,
+          "unit": "kg",
+          "hasNotes": true
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "programId": "gym-session",
@@ -111,6 +137,17 @@
     }
   ],
   "latestExerciseEntries": [
+    {
+      "exerciseId": "abdominal-crunch-machine",
+      "exerciseName": "Abdominal crunch machine",
+      "programName": "Program A",
+      "category": "core",
+      "completedAt": "2027-01-02T04:32:33.483Z",
+      "value": "45",
+      "numericValue": 45,
+      "unit": "kg",
+      "hasNotes": true
+    },
     {
       "exerciseId": "assisted-chin-up",
       "exerciseName": "Assisted chin-up",
