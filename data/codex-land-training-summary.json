@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "GymApp repository data",
-  "sourceExportedAt": "2027-01-02T04:49:38.000Z",
-  "sourceUpdatedAt": "2027-01-02T04:49:38.000Z",
+  "sourceExportedAt": "2027-01-02T04:57:54.000Z",
+  "sourceUpdatedAt": "2027-01-02T04:57:54.000Z",
   "timezone": "Australia/Brisbane",
   "window": {
     "days": 31,
@@ -12,11 +12,11 @@
   "totals": {
     "programs": 3,
     "exercises": 40,
-    "totalEntries": 265,
-    "entriesInWindow": 9,
+    "totalEntries": 266,
+    "entriesInWindow": 10,
     "sessionsInWindow": 2,
     "trainingDaysInWindow": 2,
-    "notesInWindow": 8
+    "notesInWindow": 9
   },
   "programTotals": [
     {
@@ -35,10 +35,10 @@
     },
     {
       "programName": "Program A",
-      "entries": 109,
+      "entries": 110,
       "sessions": 11,
       "trainingDays": 11,
-      "latestCompletedAt": "2027-01-02T04:49:38.000Z"
+      "latestCompletedAt": "2027-01-02T04:57:54.000Z"
     },
     {
       "programName": "Program B",
@@ -58,10 +58,10 @@
     },
     {
       "programName": "Program A",
-      "entries": 4,
+      "entries": 5,
       "sessions": 1,
       "trainingDays": 1,
-      "latestCompletedAt": "2027-01-02T04:49:38.000Z"
+      "latestCompletedAt": "2027-01-02T04:57:54.000Z"
     }
   ],
   "recentSessions": [
@@ -70,9 +70,9 @@
       "programId": "program-a",
       "programName": "Program A",
       "startedAt": "2027-01-02T04:32:33.483Z",
-      "completedAt": "2027-01-02T04:49:38.000Z",
-      "entryCount": 4,
-      "notesCount": 3,
+      "completedAt": "2027-01-02T04:57:54.000Z",
+      "entryCount": 5,
+      "notesCount": 4,
       "exercises": [
         {
           "exerciseId": "abdominal-crunch-machine",
@@ -104,6 +104,14 @@
           "value": "41",
           "numericValue": 41,
           "unit": "kg",
+          "hasNotes": true
+        },
+        {
+          "exerciseId": "rear-delt-fly",
+          "exerciseName": "Rear delt fly",
+          "value": "70",
+          "numericValue": 70,
+          "unit": "Lbs",
           "hasNotes": true
         }
       ]
@@ -551,11 +559,11 @@
       "exerciseName": "Rear delt fly",
       "programName": "Program A",
       "category": "shoulders",
-      "completedAt": "2026-11-23T08:10:46.883Z",
-      "value": "",
-      "numericValue": null,
-      "unit": "kg",
-      "hasNotes": false
+      "completedAt": "2027-01-02T04:57:54.000Z",
+      "value": "70",
+      "numericValue": 70,
+      "unit": "Lbs",
+      "hasNotes": true
     },
     {
       "exerciseId": "rotary-torso-machine",

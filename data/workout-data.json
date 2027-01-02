@@ -1,6 +1,6 @@
 {
   "appVersion": "0.1.0",
-  "exportedAt": "2027-01-02T04:49:38.000Z",
+  "exportedAt": "2027-01-02T04:57:54.000Z",
   "programs": [
     {
       "id": "program-a",
@@ -3517,6 +3517,18 @@
       "value": "41",
       "unit": "kg",
       "notes": "Different machine from the previous 19 kg pulldown; the weights are not directly comparable."
+    },
+    {
+      "id": "entry-2027-01-02-rear-delt-fly-paul-gym",
+      "exerciseId": "rear-delt-fly",
+      "exerciseName": "Rear delt fly",
+      "programId": "program-a",
+      "programName": "Program A",
+      "equipment": "rear delt / fly machine",
+      "completedAt": "2027-01-02T04:57:54.000Z",
+      "value": "70",
+      "unit": "Lbs",
+      "notes": "Same as previous recorded weight: 70 lb (31.75 kg)."
     }
   ]
 }
