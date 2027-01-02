@@ -33,6 +33,20 @@ export const abdominalCrunchMachine = exercise(
   ],
 );
 
+export const assistedDips = exercise(
+  'assisted-dips',
+  'Assisted dips',
+  'assisted dip machine',
+  'kg assistance',
+  'arms',
+  'Trains the triceps used to finish the pull in freestyle and butterfly.',
+  [
+    'Record the assistance setting. More kg means more help.',
+    'Lower slowly, keeping your shoulders away from your ears.',
+    'Stay in a comfortable range and press back up smoothly.',
+  ],
+);
+
 export const defaultPrograms: Program[] = [
   {
     id: 'program-a',
@@ -122,6 +136,7 @@ export const defaultPrograms: Program[] = [
         'Elbows high and wide',
         'Finish with hands beside ears',
       ]),
+      assistedDips,
       exercise('triceps-pressdown', 'Triceps pressdown', 'cable machine', 'kg', 'arms', 'Strengthens the final push phase of freestyle and butterfly, helping finish each stroke past the hip instead of slipping early.', [
         'Elbows pinned by sides',
         'Press rope or bar to thighs',

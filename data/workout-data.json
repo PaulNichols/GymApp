@@ -239,6 +239,20 @@
           "swimDescription": "Keeps the upper back and external rotators strong for freestyle, backstroke, and butterfly recovery positions."
         },
         {
+          "id": "assisted-dips",
+          "name": "Assisted dips",
+          "equipment": "assisted dip machine",
+          "unit": "kg assistance",
+          "category": "arms",
+          "swimDescription": "Trains the triceps used to finish the pull in freestyle and butterfly.",
+          "guideCues": [
+            "Record the assistance setting. More kg means more help.",
+            "Lower slowly, keeping your shoulders away from your ears.",
+            "Stay in a comfortable range and press back up smoothly."
+          ],
+          "videoUrl": "https://www.youtube.com/results?search_query=Assisted%20dips%20assisted%20dip%20machine%20proper%20form"
+        },
+        {
           "id": "triceps-pressdown",
           "name": "Triceps pressdown",
           "equipment": "cable machine",

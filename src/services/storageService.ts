@@ -1,4 +1,4 @@
-import { abdominalCrunchMachine, defaultPrograms } from '../data/defaultPrograms';
+import { abdominalCrunchMachine, assistedDips, defaultPrograms } from '../data/defaultPrograms';
 import type { ExportData, Program, WorkoutEntry } from '../types';
 import { findLatestRecordedEntry } from './workoutHistory';
 
@@ -6,7 +6,8 @@ const APP_VERSION = '0.1.0';
 const PROGRAMS_KEY = 'swimGymTracker.programs';
 const HISTORY_KEY = 'swimGymTracker.history';
 const PROGRAM_MIGRATION_KEY = 'swimGymTracker.programMigration';
-const DEFAULT_EXERCISE_MIGRATION = '2026-10-upper-body-flexibility';
+const DEFAULT_EXERCISE_MIGRATION = '2027-01-assisted-dips';
+const UPPER_BODY_MIGRATION = '2026-10-upper-body-flexibility';
 const PREVIOUS_EXERCISE_MIGRATION = '2026-09-flexibility-additions';
 const LEG_EXTENSION_MIGRATION = '2026-07-leg-extension';
 const FLEXIBILITY_ADDITION_IDS = new Set(['bird-dog', 'glute-bridge']);
@@ -46,6 +47,9 @@ const appendMissingDefaultPrograms = (programs: Program[]): Program[] => {
   return missingPrograms.length > 0 ? [...programs, ...structuredClone(missingPrograms)] : programs;
 };
 
+const hasAssistedDips = (program: Program): boolean =>
+  program.exercises.some((item) => item.id === assistedDips.id || /^assisted dips?$/i.test(item.name.trim()));
+
 const appendMissingDefaultExercises = (programs: Program[], includedExerciseIds?: ReadonlySet<string>): Program[] =>
   programs.map((program) => {
     const defaultProgram = defaultProgramsById.get(program.id);
@@ -55,6 +59,9 @@ const appendMissingDefaultExercises = (programs: Program[], includedExerciseIds?
     }
 
     const existingExerciseIds = new Set(program.exercises.map((exercise) => exercise.id));
+    if (program.id === 'program-b' && hasAssistedDips(program)) {
+      existingExerciseIds.add(assistedDips.id);
+    }
     const missingExercises = defaultProgram.exercises.filter(
       (exercise) =>
         !existingExerciseIds.has(exercise.id) && (!includedExerciseIds || includedExerciseIds.has(exercise.id)),
@@ -73,6 +80,17 @@ const removeReplacedDefaultExercises = (programs: Program[]): Program[] =>
     ...program,
     exercises: program.exercises.filter((exercise) => !REPLACED_DEFAULT_EXERCISE_IDS.has(exercise.id)),
   }));
+
+const addAssistedDips = (program: Program): Program => {
+  if (program.id !== 'program-b' || hasAssistedDips(program)) {
+    return program;
+  }
+
+  const exercises = [...program.exercises];
+  const pressdown = exercises.findIndex((item) => item.id === 'triceps-pressdown');
+  exercises.splice(pressdown < 0 ? exercises.length : pressdown, 0, structuredClone(assistedDips));
+  return { ...program, exercises };
+};
 
 const replaceRotaryTorsoMachine = (program: Program): Program => {
   if (program.id !== 'program-a') {
@@ -173,14 +191,14 @@ export const storageService = {
 
     const enriched = appendMissingDefaultPrograms(enrichPrograms(programs.map(replaceRotaryTorsoMachine)));
     const currentMigration = localStorage.getItem(PROGRAM_MIGRATION_KEY);
-    let migrated = enriched;
+    let migrated = currentMigration === DEFAULT_EXERCISE_MIGRATION ? enriched : enriched.map(addAssistedDips);
 
     if (currentMigration === PREVIOUS_EXERCISE_MIGRATION) {
-      migrated = appendMissingDefaultExercises(enriched, UPPER_BODY_ADDITION_IDS);
+      migrated = appendMissingDefaultExercises(migrated, UPPER_BODY_ADDITION_IDS);
     } else if (currentMigration === LEG_EXTENSION_MIGRATION) {
-      migrated = appendMissingDefaultExercises(enriched, new Set([...FLEXIBILITY_ADDITION_IDS, ...UPPER_BODY_ADDITION_IDS]));
-    } else if (currentMigration !== DEFAULT_EXERCISE_MIGRATION) {
-      migrated = appendMissingDefaultExercises(removeReplacedDefaultExercises(enriched));
+      migrated = appendMissingDefaultExercises(migrated, new Set([...FLEXIBILITY_ADDITION_IDS, ...UPPER_BODY_ADDITION_IDS]));
+    } else if (currentMigration !== UPPER_BODY_MIGRATION && currentMigration !== DEFAULT_EXERCISE_MIGRATION) {
+      migrated = appendMissingDefaultExercises(removeReplacedDefaultExercises(migrated));
     }
 
     localStorage.setItem(PROGRAM_MIGRATION_KEY, DEFAULT_EXERCISE_MIGRATION);

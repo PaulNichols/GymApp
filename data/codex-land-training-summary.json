@@ -11,7 +11,7 @@
   },
   "totals": {
     "programs": 3,
-    "exercises": 40,
+    "exercises": 41,
     "totalEntries": 269,
     "entriesInWindow": 13,
     "sessionsInWindow": 2,
@@ -722,7 +722,7 @@
       "id": "program-b",
       "name": "Program B",
       "description": "Swim power, back, hips, shoulders",
-      "exerciseCount": 13
+      "exerciseCount": 14
     },
     {
       "id": "flexibility",

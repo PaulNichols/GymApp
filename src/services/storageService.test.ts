@@ -44,7 +44,7 @@ describe('storageService program migrations', () => {
     expect(migratedFlexibility?.exercises.map((exercise) => exercise.id)).toEqual(
       expect.arrayContaining(['bird-dog', 'glute-bridge', 'seated-chest-opener', 'cross-body-shoulder-stretch', 'seated-upper-back-twist']),
     );
-    expect(localStorage.getItem('swimGymTracker.programMigration')).toBe('2026-10-upper-body-flexibility');
+    expect(localStorage.getItem('swimGymTracker.programMigration')).toBe('2027-01-assisted-dips');
   });
 
   it('appends only the upper-body stretches to September routines and preserves edits, order, deletions, and history', () => {
@@ -93,5 +93,46 @@ describe('storageService program migrations', () => {
     const exercises = storageService.getPrograms().find((program) => program.id === 'flexibility')!.exercises;
     expect(exercises.filter((exercise) => exercise.id === shoulder.id)).toEqual([shoulder]);
     expect(exercises.filter((exercise) => exercise.id === 'seated-upper-back-twist')).toHaveLength(1);
+  });
+
+  it('starts with a single assisted dip in B only, before triceps pressdown', () => {
+    const programs = storageService.getPrograms();
+    const b = programs.find((p) => p.id === 'program-b')!;
+    const index = b.exercises.findIndex((ex) => ex.id === 'triceps-pressdown');
+    expect(b.exercises[index - 1]).toMatchObject({ id: 'assisted-dips', unit: 'kg assistance' });
+    expect(programs.flatMap((p) => p.exercises).filter((ex) => ex.id === 'assisted-dips')).toHaveLength(1);
+  });
+
+  it.each(['2026-07-leg-extension', '2026-09-flexibility-additions', '2026-10-upper-body-flexibility'])(
+    'adds dips once to %s without resetting custom exercises or logging a workout',
+    (version) => {
+      const programs = structuredClone(defaultPrograms);
+      const b = programs.find((p) => p.id === 'program-b')!;
+      b.exercises = b.exercises.filter((ex) => !['assisted-dips', 'face-pull'].includes(ex.id)).reverse();
+      b.exercises[0].name = 'My exercise';
+      storageService.savePrograms(programs);
+      localStorage.setItem('swimGymTracker.programMigration', version);
+      const updated = storageService.getPrograms();
+      const migratedB = updated.find((p) => p.id === 'program-b')!;
+      const index = migratedB.exercises.findIndex((ex) => ex.id === 'triceps-pressdown');
+      expect(migratedB.exercises[index - 1].id).toBe('assisted-dips');
+      expect(storageService.getPrograms()).toEqual(updated);
+      migratedB.exercises.splice(index - 1, 1);
+      expect(updated).toEqual(programs);
+      storageService.savePrograms(updated);
+      expect(storageService.getPrograms()).toEqual(programs);
+      expect(storageService.getWorkoutHistory()).toEqual([]);
+    },
+  );
+
+  it('keeps a locally renamed or custom dip exercise without adding a duplicate', () => {
+    const programs = structuredClone(defaultPrograms);
+    const b = programs.find((p) => p.id === 'program-b')!;
+    const dip = b.exercises.find((ex) => ex.id === 'assisted-dips')!;
+    dip.id = 'custom-dip';
+    dip.name = 'Assisted dip';
+    storageService.savePrograms(programs);
+    localStorage.setItem('swimGymTracker.programMigration', '2026-10-upper-body-flexibility');
+    expect(storageService.getPrograms()).toEqual(programs);
   });
 });
