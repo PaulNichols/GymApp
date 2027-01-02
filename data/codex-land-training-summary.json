@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "GymApp repository data",
-  "sourceExportedAt": "2027-01-02T05:16:42.006Z",
-  "sourceUpdatedAt": "2027-01-02T05:16:42.006Z",
+  "sourceExportedAt": "2027-01-02T05:24:55.633Z",
+  "sourceUpdatedAt": "2027-01-02T05:24:55.633Z",
   "timezone": "Australia/Brisbane",
   "window": {
     "days": 31,
@@ -12,8 +12,8 @@
   "totals": {
     "programs": 3,
     "exercises": 40,
-    "totalEntries": 270,
-    "entriesInWindow": 14,
+    "totalEntries": 271,
+    "entriesInWindow": 15,
     "sessionsInWindow": 2,
     "trainingDaysInWindow": 2,
     "notesInWindow": 12
@@ -35,10 +35,10 @@
     },
     {
       "programName": "Program A",
-      "entries": 114,
+      "entries": 115,
       "sessions": 11,
       "trainingDays": 11,
-      "latestCompletedAt": "2027-01-02T05:16:42.006Z"
+      "latestCompletedAt": "2027-01-02T05:24:55.633Z"
     },
     {
       "programName": "Program B",
@@ -58,10 +58,10 @@
     },
     {
       "programName": "Program A",
-      "entries": 9,
+      "entries": 10,
       "sessions": 1,
       "trainingDays": 1,
-      "latestCompletedAt": "2027-01-02T05:16:42.006Z"
+      "latestCompletedAt": "2027-01-02T05:24:55.633Z"
     }
   ],
   "recentSessions": [
@@ -70,8 +70,8 @@
       "programId": "program-a",
       "programName": "Program A",
       "startedAt": "2027-01-02T04:32:33.483Z",
-      "completedAt": "2027-01-02T05:16:42.006Z",
-      "entryCount": 9,
+      "completedAt": "2027-01-02T05:24:55.633Z",
+      "entryCount": 10,
       "notesCount": 7,
       "exercises": [
         {
@@ -145,6 +145,14 @@
           "numericValue": 30,
           "unit": "seconds",
           "hasNotes": true
+        },
+        {
+          "exerciseId": "shoulder-press-machine",
+          "exerciseName": "Shoulder press machine",
+          "value": "15",
+          "numericValue": 15,
+          "unit": "kg",
+          "hasNotes": false
         }
       ]
     },
@@ -633,13 +641,13 @@
     {
       "exerciseId": "shoulder-press-machine",
       "exerciseName": "Shoulder press machine",
-      "programName": "Gym session",
+      "programName": "Program A",
       "category": "shoulders",
-      "completedAt": "2026-12-28T04:23:57.000Z",
+      "completedAt": "2027-01-02T05:24:55.633Z",
       "value": "15",
       "numericValue": 15,
       "unit": "kg",
-      "hasNotes": true
+      "hasNotes": false
     },
     {
       "exerciseId": "single-arm-dumbbell-row",

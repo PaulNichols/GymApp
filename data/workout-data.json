@@ -1,6 +1,6 @@
 {
   "appVersion": "0.1.0",
-  "exportedAt": "2027-01-02T05:16:42.006Z",
+  "exportedAt": "2027-01-02T05:24:55.633Z",
   "programs": [
     {
       "id": "program-a",
@@ -3576,6 +3576,17 @@
       "value": "30",
       "unit": "seconds",
       "notes": "3 × 30 seconds at 20 kg"
+    },
+    {
+      "id": "entry-2027-01-02-shoulder-press-machine-paul-gym",
+      "exerciseId": "shoulder-press-machine",
+      "exerciseName": "Shoulder press machine",
+      "programId": "program-a",
+      "programName": "Program A",
+      "equipment": "shoulder press machine",
+      "completedAt": "2027-01-02T05:24:55.633Z",
+      "value": "15",
+      "unit": "kg"
     }
   ]
 }
