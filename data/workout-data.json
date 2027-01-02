@@ -1,6 +1,6 @@
 {
   "appVersion": "0.1.0",
-  "exportedAt": "2027-01-02T05:10:14.918Z",
+  "exportedAt": "2027-01-02T05:11:31.698Z",
   "programs": [
     {
       "id": "program-a",
@@ -3552,6 +3552,18 @@
       "value": "15",
       "unit": "kg",
       "notes": "15 kg per hand"
+    },
+    {
+      "id": "entry-2027-01-02-dumbbell-external-rotation-paul-gym",
+      "exerciseId": "dumbbell-external-rotation",
+      "exerciseName": "Dumbbell external rotation",
+      "programId": "program-a",
+      "programName": "Program A",
+      "equipment": "dumbbell",
+      "completedAt": "2027-01-02T05:11:31.698Z",
+      "value": "6",
+      "unit": "kg",
+      "notes": "6 kg per hand"
     }
   ]
 }

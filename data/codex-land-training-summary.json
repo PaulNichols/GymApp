@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "GymApp repository data",
-  "sourceExportedAt": "2027-01-02T05:10:14.918Z",
-  "sourceUpdatedAt": "2027-01-02T05:10:14.918Z",
+  "sourceExportedAt": "2027-01-02T05:11:31.698Z",
+  "sourceUpdatedAt": "2027-01-02T05:11:31.698Z",
   "timezone": "Australia/Brisbane",
   "window": {
     "days": 31,
@@ -12,11 +12,11 @@
   "totals": {
     "programs": 3,
     "exercises": 40,
-    "totalEntries": 268,
-    "entriesInWindow": 12,
+    "totalEntries": 269,
+    "entriesInWindow": 13,
     "sessionsInWindow": 2,
     "trainingDaysInWindow": 2,
-    "notesInWindow": 10
+    "notesInWindow": 11
   },
   "programTotals": [
     {
@@ -35,10 +35,10 @@
     },
     {
       "programName": "Program A",
-      "entries": 112,
+      "entries": 113,
       "sessions": 11,
       "trainingDays": 11,
-      "latestCompletedAt": "2027-01-02T05:10:14.918Z"
+      "latestCompletedAt": "2027-01-02T05:11:31.698Z"
     },
     {
       "programName": "Program B",
@@ -58,10 +58,10 @@
     },
     {
       "programName": "Program A",
-      "entries": 7,
+      "entries": 8,
       "sessions": 1,
       "trainingDays": 1,
-      "latestCompletedAt": "2027-01-02T05:10:14.918Z"
+      "latestCompletedAt": "2027-01-02T05:11:31.698Z"
     }
   ],
   "recentSessions": [
@@ -70,9 +70,9 @@
       "programId": "program-a",
       "programName": "Program A",
       "startedAt": "2027-01-02T04:32:33.483Z",
-      "completedAt": "2027-01-02T05:10:14.918Z",
-      "entryCount": 7,
-      "notesCount": 5,
+      "completedAt": "2027-01-02T05:11:31.698Z",
+      "entryCount": 8,
+      "notesCount": 6,
       "exercises": [
         {
           "exerciseId": "abdominal-crunch-machine",
@@ -127,6 +127,14 @@
           "exerciseName": "Dumbbell Romanian deadlift",
           "value": "15",
           "numericValue": 15,
+          "unit": "kg",
+          "hasNotes": true
+        },
+        {
+          "exerciseId": "dumbbell-external-rotation",
+          "exerciseName": "Dumbbell external rotation",
+          "value": "6",
+          "numericValue": 6,
           "unit": "kg",
           "hasNotes": true
         }
@@ -322,11 +330,11 @@
       "exerciseName": "Dumbbell external rotation",
       "programName": "Program A",
       "category": "shoulders",
-      "completedAt": "2026-11-23T08:10:56.905Z",
-      "value": "7",
-      "numericValue": 7,
+      "completedAt": "2027-01-02T05:11:31.698Z",
+      "value": "6",
+      "numericValue": 6,
       "unit": "kg",
-      "hasNotes": false
+      "hasNotes": true
     },
     {
       "exerciseId": "dumbbell-pullover",
