@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "GymApp repository data",
-  "sourceExportedAt": "2027-01-02T04:32:33.483Z",
-  "sourceUpdatedAt": "2027-01-02T04:32:33.483Z",
+  "sourceExportedAt": "2027-01-02T04:36:56.408Z",
+  "sourceUpdatedAt": "2027-01-02T04:36:56.408Z",
   "timezone": "Australia/Brisbane",
   "window": {
     "days": 31,
@@ -12,11 +12,11 @@
   "totals": {
     "programs": 3,
     "exercises": 40,
-    "totalEntries": 262,
-    "entriesInWindow": 6,
+    "totalEntries": 263,
+    "entriesInWindow": 7,
     "sessionsInWindow": 2,
     "trainingDaysInWindow": 2,
-    "notesInWindow": 6
+    "notesInWindow": 7
   },
   "programTotals": [
     {
@@ -35,10 +35,10 @@
     },
     {
       "programName": "Program A",
-      "entries": 106,
+      "entries": 107,
       "sessions": 11,
       "trainingDays": 11,
-      "latestCompletedAt": "2027-01-02T04:32:33.483Z"
+      "latestCompletedAt": "2027-01-02T04:36:56.408Z"
     },
     {
       "programName": "Program B",
@@ -58,10 +58,10 @@
     },
     {
       "programName": "Program A",
-      "entries": 1,
+      "entries": 2,
       "sessions": 1,
       "trainingDays": 1,
-      "latestCompletedAt": "2027-01-02T04:32:33.483Z"
+      "latestCompletedAt": "2027-01-02T04:36:56.408Z"
     }
   ],
   "recentSessions": [
@@ -70,15 +70,23 @@
       "programId": "program-a",
       "programName": "Program A",
       "startedAt": "2027-01-02T04:32:33.483Z",
-      "completedAt": "2027-01-02T04:32:33.483Z",
-      "entryCount": 1,
-      "notesCount": 1,
+      "completedAt": "2027-01-02T04:36:56.408Z",
+      "entryCount": 2,
+      "notesCount": 2,
       "exercises": [
         {
           "exerciseId": "abdominal-crunch-machine",
           "exerciseName": "Abdominal crunch machine",
           "value": "45",
           "numericValue": 45,
+          "unit": "kg",
+          "hasNotes": true
+        },
+        {
+          "exerciseId": "assisted-chin-up",
+          "exerciseName": "Assisted chin-up",
+          "value": "12",
+          "numericValue": 12,
           "unit": "kg",
           "hasNotes": true
         }
@@ -153,11 +161,11 @@
       "exerciseName": "Assisted chin-up",
       "programName": "Program A",
       "category": "pull",
-      "completedAt": "2026-11-23T08:10:44.683Z",
+      "completedAt": "2027-01-02T04:36:56.408Z",
       "value": "12",
       "numericValue": 12,
       "unit": "kg",
-      "hasNotes": false
+      "hasNotes": true
     },
     {
       "exerciseId": "bird-dog",

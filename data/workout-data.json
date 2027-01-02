@@ -1,6 +1,6 @@
 {
   "appVersion": "0.1.0",
-  "exportedAt": "2027-01-02T04:32:33.483Z",
+  "exportedAt": "2027-01-02T04:36:56.408Z",
   "programs": [
     {
       "id": "program-a",
@@ -3482,6 +3482,18 @@
       "value": "45",
       "unit": "kg",
       "notes": "3 sets of 12 reps"
+    },
+    {
+      "id": "entry-2027-01-02-assisted-chin-up-paul-gym",
+      "exerciseId": "assisted-chin-up",
+      "exerciseName": "Assisted chin-up",
+      "programId": "program-a",
+      "programName": "Program A",
+      "equipment": "assisted chin-up machine",
+      "completedAt": "2027-01-02T04:36:56.408Z",
+      "value": "12",
+      "unit": "kg",
+      "notes": "12 kg of assistance"
     }
   ]
 }
