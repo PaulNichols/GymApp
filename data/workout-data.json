@@ -1,6 +1,6 @@
 {
   "appVersion": "0.1.0",
-  "exportedAt": "2027-01-02T05:24:55.633Z",
+  "exportedAt": "2027-01-02T05:28:23.653Z",
   "programs": [
     {
       "id": "program-a",
@@ -3587,6 +3587,18 @@
       "completedAt": "2027-01-02T05:24:55.633Z",
       "value": "15",
       "unit": "kg"
+    },
+    {
+      "id": "entry-2027-01-02-weighted-dead-bug-hollow-hold-paul-gym",
+      "exerciseId": "weighted-dead-bug-hollow-hold",
+      "exerciseName": "Weighted dead bug / hollow hold",
+      "programId": "program-a",
+      "programName": "Program A",
+      "equipment": "dumbbell or bodyweight",
+      "completedAt": "2027-01-02T05:28:23.653Z",
+      "value": "",
+      "unit": "seconds",
+      "notes": "Completed"
     }
   ]
 }

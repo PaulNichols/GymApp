@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "GymApp repository data",
-  "sourceExportedAt": "2027-01-02T05:24:55.633Z",
-  "sourceUpdatedAt": "2027-01-02T05:24:55.633Z",
+  "sourceExportedAt": "2027-01-02T05:28:23.653Z",
+  "sourceUpdatedAt": "2027-01-02T05:28:23.653Z",
   "timezone": "Australia/Brisbane",
   "window": {
     "days": 31,
@@ -12,11 +12,11 @@
   "totals": {
     "programs": 3,
     "exercises": 40,
-    "totalEntries": 271,
-    "entriesInWindow": 15,
+    "totalEntries": 272,
+    "entriesInWindow": 16,
     "sessionsInWindow": 2,
     "trainingDaysInWindow": 2,
-    "notesInWindow": 12
+    "notesInWindow": 13
   },
   "programTotals": [
     {
@@ -35,10 +35,10 @@
     },
     {
       "programName": "Program A",
-      "entries": 115,
+      "entries": 116,
       "sessions": 11,
       "trainingDays": 11,
-      "latestCompletedAt": "2027-01-02T05:24:55.633Z"
+      "latestCompletedAt": "2027-01-02T05:28:23.653Z"
     },
     {
       "programName": "Program B",
@@ -58,10 +58,10 @@
     },
     {
       "programName": "Program A",
-      "entries": 10,
+      "entries": 11,
       "sessions": 1,
       "trainingDays": 1,
-      "latestCompletedAt": "2027-01-02T05:24:55.633Z"
+      "latestCompletedAt": "2027-01-02T05:28:23.653Z"
     }
   ],
   "recentSessions": [
@@ -70,9 +70,9 @@
       "programId": "program-a",
       "programName": "Program A",
       "startedAt": "2027-01-02T04:32:33.483Z",
-      "completedAt": "2027-01-02T05:24:55.633Z",
-      "entryCount": 10,
-      "notesCount": 7,
+      "completedAt": "2027-01-02T05:28:23.653Z",
+      "entryCount": 11,
+      "notesCount": 8,
       "exercises": [
         {
           "exerciseId": "abdominal-crunch-machine",
@@ -153,6 +153,14 @@
           "numericValue": 15,
           "unit": "kg",
           "hasNotes": false
+        },
+        {
+          "exerciseId": "weighted-dead-bug-hollow-hold",
+          "exerciseName": "Weighted dead bug / hollow hold",
+          "value": "",
+          "numericValue": null,
+          "unit": "seconds",
+          "hasNotes": true
         }
       ]
     },
@@ -720,11 +728,11 @@
       "exerciseName": "Weighted dead bug / hollow hold",
       "programName": "Program A",
       "category": "core",
-      "completedAt": "2026-11-23T08:14:35.963Z",
-      "value": "10",
-      "numericValue": 10,
+      "completedAt": "2027-01-02T05:28:23.653Z",
+      "value": "",
+      "numericValue": null,
       "unit": "seconds",
-      "hasNotes": false
+      "hasNotes": true
     }
   ],
   "programs": [
