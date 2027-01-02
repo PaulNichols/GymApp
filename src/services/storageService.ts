@@ -6,7 +6,8 @@ const APP_VERSION = '0.1.0';
 const PROGRAMS_KEY = 'swimGymTracker.programs';
 const HISTORY_KEY = 'swimGymTracker.history';
 const PROGRAM_MIGRATION_KEY = 'swimGymTracker.programMigration';
-const DEFAULT_EXERCISE_MIGRATION = '2027-01-assisted-dips';
+const DEFAULT_EXERCISE_MIGRATION = '2027-01-program-a-leg-press';
+const ASSISTED_DIPS_MIGRATION = '2027-01-assisted-dips';
 const UPPER_BODY_MIGRATION = '2026-10-upper-body-flexibility';
 const PREVIOUS_EXERCISE_MIGRATION = '2026-09-flexibility-additions';
 const LEG_EXTENSION_MIGRATION = '2026-07-leg-extension';
@@ -191,18 +192,27 @@ export const storageService = {
 
     const enriched = appendMissingDefaultPrograms(enrichPrograms(programs.map(replaceRotaryTorsoMachine)));
     const currentMigration = localStorage.getItem(PROGRAM_MIGRATION_KEY);
-    let migrated = currentMigration === DEFAULT_EXERCISE_MIGRATION ? enriched : enriched.map(addAssistedDips);
+    const hasDipUpdate = currentMigration === ASSISTED_DIPS_MIGRATION || currentMigration === DEFAULT_EXERCISE_MIGRATION;
+    let migrated = hasDipUpdate ? enriched : enriched.map(addAssistedDips);
 
     if (currentMigration === PREVIOUS_EXERCISE_MIGRATION) {
       migrated = appendMissingDefaultExercises(migrated, UPPER_BODY_ADDITION_IDS);
     } else if (currentMigration === LEG_EXTENSION_MIGRATION) {
       migrated = appendMissingDefaultExercises(migrated, new Set([...FLEXIBILITY_ADDITION_IDS, ...UPPER_BODY_ADDITION_IDS]));
-    } else if (currentMigration !== UPPER_BODY_MIGRATION && currentMigration !== DEFAULT_EXERCISE_MIGRATION) {
+    } else if (currentMigration !== UPPER_BODY_MIGRATION && !hasDipUpdate) {
       migrated = appendMissingDefaultExercises(removeReplacedDefaultExercises(migrated));
     }
 
-    localStorage.setItem(PROGRAM_MIGRATION_KEY, DEFAULT_EXERCISE_MIGRATION);
+    if (currentMigration !== DEFAULT_EXERCISE_MIGRATION) {
+      migrated = migrated.map((program) =>
+        program.id === 'program-a'
+          ? { ...program, exercises: program.exercises.filter((exercise) => exercise.id !== 'single-leg-leg-press') }
+          : program,
+      );
+    }
+
     writeJson(PROGRAMS_KEY, migrated);
+    localStorage.setItem(PROGRAM_MIGRATION_KEY, DEFAULT_EXERCISE_MIGRATION);
     return migrated;
   },
 

@@ -44,7 +44,7 @@ describe('storageService program migrations', () => {
     expect(migratedFlexibility?.exercises.map((exercise) => exercise.id)).toEqual(
       expect.arrayContaining(['bird-dog', 'glute-bridge', 'seated-chest-opener', 'cross-body-shoulder-stretch', 'seated-upper-back-twist']),
     );
-    expect(localStorage.getItem('swimGymTracker.programMigration')).toBe('2027-01-assisted-dips');
+    expect(localStorage.getItem('swimGymTracker.programMigration')).toBe('2027-01-program-a-leg-press');
   });
 
   it('appends only the upper-body stretches to September routines and preserves edits, order, deletions, and history', () => {
@@ -135,4 +135,38 @@ describe('storageService program migrations', () => {
     localStorage.setItem('swimGymTracker.programMigration', '2026-10-upper-body-flexibility');
     expect(storageService.getPrograms()).toEqual(programs);
   });
+
+  it('keeps only the regular leg press in new Program A routines', () => {
+    const a = storageService.getPrograms().find((p) => p.id === 'program-a')!;
+    expect(a.exercises.filter((ex) => ex.id.endsWith('leg-press')).map((ex) => ex.id)).toEqual(['leg-press']);
+  });
+
+  it.each(['2026-10-upper-body-flexibility', '2027-01-assisted-dips'])(
+    'removes only the old single-leg press on upgrade from %s without losing history',
+    (version) => {
+      const programs = structuredClone(defaultPrograms);
+      const a = programs.find((p) => p.id === 'program-a')!;
+      const b = programs.find((p) => p.id === 'program-b')!;
+      a.exercises = a.exercises.filter((ex) => ex.id !== 'rear-delt-fly').reverse();
+      const regular = a.exercises.find((ex) => ex.id === 'leg-press')!;
+      regular.guideCues = ['My seat setup'];
+      const single = { ...regular, id: 'single-leg-leg-press', name: 'Single-leg leg press' };
+      if (version === '2027-01-assisted-dips') {
+        b.exercises = b.exercises.filter((ex) => ex.id !== 'assisted-dips');
+      }
+      const expected = structuredClone(programs);
+      a.exercises.splice(1, 0, single);
+      const history = [{ id: 'past', exerciseId: single.id, exerciseName: single.name, programId: a.id,
+        programName: a.name, equipment: single.equipment, completedAt: '2026-11-23T08:19:03Z', value: '', unit: 'kg' }];
+      storageService.savePrograms(programs);
+      storageService.saveWorkoutHistory(history);
+      localStorage.setItem('swimGymTracker.programMigration', version);
+
+      expect(storageService.getPrograms()).toEqual(expected);
+      expect(storageService.getPrograms()).toEqual(expected);
+      expect(storageService.getWorkoutHistory()).toEqual(history);
+      storageService.savePrograms(programs);
+      expect(storageService.getPrograms()).toEqual(programs);
+    },
+  );
 });

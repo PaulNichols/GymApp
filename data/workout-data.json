@@ -134,20 +134,6 @@
           "swimDescription": "Builds grip, trunk stiffness, and shoulder packing that carry over to freestyle and backstroke pull stability late in a set."
         },
         {
-          "id": "single-leg-leg-press",
-          "name": "Single-leg leg press",
-          "equipment": "leg press machine",
-          "unit": "kg",
-          "category": "legs",
-          "swimDescription": "Builds single-leg hip and knee strength for starts, turns, and kick symmetry, while using a stable machine setup instead of balance-heavy split squats.",
-          "guideCues": [
-            "Set the seat so the range feels controlled",
-            "Press through the whole foot",
-            "Keep knee tracking in line with toes"
-          ],
-          "videoUrl": "https://www.youtube.com/results?search_query=Single-leg%20leg%20press%20leg%20press%20machine%20proper%20form"
-        },
-        {
           "id": "shoulder-press-machine",
           "name": "Shoulder press machine",
           "equipment": "shoulder press machine",

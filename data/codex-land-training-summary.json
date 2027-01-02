@@ -11,7 +11,7 @@
   },
   "totals": {
     "programs": 3,
-    "exercises": 41,
+    "exercises": 40,
     "totalEntries": 270,
     "entriesInWindow": 14,
     "sessionsInWindow": 2,
@@ -656,7 +656,7 @@
       "exerciseId": "single-leg-leg-press",
       "exerciseName": "Single-leg leg press",
       "programName": "Program A",
-      "category": "legs",
+      "category": "",
       "completedAt": "2026-11-23T08:19:03.620Z",
       "value": "",
       "numericValue": null,
@@ -724,7 +724,7 @@
       "id": "program-a",
       "name": "Program A",
       "description": "Pull, legs, core",
-      "exerciseCount": 12
+      "exerciseCount": 11
     },
     {
       "id": "program-b",

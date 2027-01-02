@@ -78,11 +78,6 @@ export const defaultPrograms: Program[] = [
         'Lower until knees bend comfortably',
         'Drive through mid-foot, no knee lockout',
       ]),
-      exercise('single-leg-leg-press', 'Single-leg leg press', 'leg press machine', 'kg', 'legs', 'Builds single-leg hip and knee strength for starts, turns, and kick symmetry, while using a stable machine setup instead of balance-heavy split squats.', [
-        'Set the seat so the range feels controlled',
-        'Press through the whole foot',
-        'Keep knee tracking in line with toes',
-      ]),
       exercise('dumbbell-romanian-deadlift', 'Dumbbell Romanian deadlift', 'dumbbells', 'kg', 'legs', 'Strengthens hamstrings and glutes for dolphin kick and freestyle kick rhythm, while also protecting the lower back during starts and turns.', [
         'Push hips back first',
         'Dumbbells track close to legs',
