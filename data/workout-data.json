@@ -1,6 +1,6 @@
 {
   "appVersion": "0.1.0",
-  "exportedAt": "2027-01-02T04:45:53.366Z",
+  "exportedAt": "2027-01-02T04:49:38.000Z",
   "programs": [
     {
       "id": "program-a",
@@ -3505,6 +3505,18 @@
       "completedAt": "2027-01-02T04:45:53.366Z",
       "value": "45",
       "unit": "kg"
+    },
+    {
+      "id": "entry-2027-01-02-straight-arm-pulldown-paul-gym",
+      "exerciseId": "straight-arm-pulldown",
+      "exerciseName": "Straight-arm pulldown",
+      "programId": "program-a",
+      "programName": "Program A",
+      "equipment": "cable machine",
+      "completedAt": "2027-01-02T04:49:38.000Z",
+      "value": "41",
+      "unit": "kg",
+      "notes": "Different machine from the previous 19 kg pulldown; the weights are not directly comparable."
     }
   ]
 }

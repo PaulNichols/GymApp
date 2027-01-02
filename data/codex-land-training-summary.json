@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "GymApp repository data",
-  "sourceExportedAt": "2027-01-02T04:45:53.366Z",
-  "sourceUpdatedAt": "2027-01-02T04:45:53.366Z",
+  "sourceExportedAt": "2027-01-02T04:49:38.000Z",
+  "sourceUpdatedAt": "2027-01-02T04:49:38.000Z",
   "timezone": "Australia/Brisbane",
   "window": {
     "days": 31,
@@ -12,11 +12,11 @@
   "totals": {
     "programs": 3,
     "exercises": 40,
-    "totalEntries": 264,
-    "entriesInWindow": 8,
+    "totalEntries": 265,
+    "entriesInWindow": 9,
     "sessionsInWindow": 2,
     "trainingDaysInWindow": 2,
-    "notesInWindow": 7
+    "notesInWindow": 8
   },
   "programTotals": [
     {
@@ -35,10 +35,10 @@
     },
     {
       "programName": "Program A",
-      "entries": 108,
+      "entries": 109,
       "sessions": 11,
       "trainingDays": 11,
-      "latestCompletedAt": "2027-01-02T04:45:53.366Z"
+      "latestCompletedAt": "2027-01-02T04:49:38.000Z"
     },
     {
       "programName": "Program B",
@@ -58,10 +58,10 @@
     },
     {
       "programName": "Program A",
-      "entries": 3,
+      "entries": 4,
       "sessions": 1,
       "trainingDays": 1,
-      "latestCompletedAt": "2027-01-02T04:45:53.366Z"
+      "latestCompletedAt": "2027-01-02T04:49:38.000Z"
     }
   ],
   "recentSessions": [
@@ -70,9 +70,9 @@
       "programId": "program-a",
       "programName": "Program A",
       "startedAt": "2027-01-02T04:32:33.483Z",
-      "completedAt": "2027-01-02T04:45:53.366Z",
-      "entryCount": 3,
-      "notesCount": 2,
+      "completedAt": "2027-01-02T04:49:38.000Z",
+      "entryCount": 4,
+      "notesCount": 3,
       "exercises": [
         {
           "exerciseId": "abdominal-crunch-machine",
@@ -97,6 +97,14 @@
           "numericValue": 45,
           "unit": "kg",
           "hasNotes": false
+        },
+        {
+          "exerciseId": "straight-arm-pulldown",
+          "exerciseName": "Straight-arm pulldown",
+          "value": "41",
+          "numericValue": 41,
+          "unit": "kg",
+          "hasNotes": true
         }
       ]
     },
@@ -642,11 +650,11 @@
       "exerciseName": "Straight-arm pulldown",
       "programName": "Program A",
       "category": "pull",
-      "completedAt": "2026-11-23T08:10:45.665Z",
-      "value": "19",
-      "numericValue": 19,
+      "completedAt": "2027-01-02T04:49:38.000Z",
+      "value": "41",
+      "numericValue": 41,
       "unit": "kg",
-      "hasNotes": false
+      "hasNotes": true
     },
     {
       "exerciseId": "triceps-pressdown",
