@@ -1,6 +1,6 @@
 {
   "appVersion": "0.1.0",
-  "exportedAt": "2027-01-02T05:04:05.847Z",
+  "exportedAt": "2027-01-02T05:10:14.918Z",
   "programs": [
     {
       "id": "program-a",
@@ -3540,6 +3540,18 @@
       "completedAt": "2027-01-02T05:04:05.847Z",
       "value": "45",
       "unit": "kg"
+    },
+    {
+      "id": "entry-2027-01-02-dumbbell-romanian-deadlift-paul-gym",
+      "exerciseId": "dumbbell-romanian-deadlift",
+      "exerciseName": "Dumbbell Romanian deadlift",
+      "programId": "program-a",
+      "programName": "Program A",
+      "equipment": "dumbbells",
+      "completedAt": "2027-01-02T05:10:14.918Z",
+      "value": "15",
+      "unit": "kg",
+      "notes": "15 kg per hand"
     }
   ]
 }
